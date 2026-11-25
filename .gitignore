@@ -1,0 +1,14 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+backend/storage/
+frontend/node_modules/
+frontend/dist/
+.agents/
+.codex/
+.aws/
+.gemini/
+.claude/
+ANTIGRAVITY_PROMPT.md

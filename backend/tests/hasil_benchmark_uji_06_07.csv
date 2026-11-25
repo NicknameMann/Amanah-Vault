@@ -1,0 +1,11 @@
+test_id,operation,size_bytes,iterations,elapsed_ms,average_ms
+UJI-06,encrypt,102400,1,2.326,2.326
+UJI-06,decrypt,102400,1,0.227,0.227
+UJI-06,encrypt,1048576,1,6.02,6.02
+UJI-06,decrypt,1048576,1,1.658,1.658
+UJI-06,encrypt,10485760,1,40.798,40.798
+UJI-06,decrypt,10485760,1,11.336,11.336
+UJI-06,encrypt,52428800,1,217.042,217.042
+UJI-06,decrypt,52428800,1,63.752,63.752
+UJI-07,split,32,100,10.276,0.103
+UJI-07,combine,32,100,2.465,0.025
