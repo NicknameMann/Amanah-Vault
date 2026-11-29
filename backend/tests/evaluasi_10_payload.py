@@ -41,39 +41,33 @@ from app.crypto_engine import (  # noqa: E402
 from app.main import app, db  # noqa: E402
 
 
-PAYLOAD_SPECS = [
-    ("payload_01_1KB.txt", 1024, "text/plain"),
-    ("payload_02_10KB.txt", 10 * 1024, "text/plain"),
-    ("payload_03_50KB.docx", 50 * 1024, "application/vnd.openxmlformats-officedocument.wordprocessingml.document"),
-    ("payload_04_100KB.png", 100 * 1024, "image/png"),
-    ("payload_05_500KB.jpg", 500 * 1024, "image/jpeg"),
-    ("payload_06_1MB.pdf", 1024 * 1024, "application/pdf"),
-    ("payload_07_5MB.xlsx", 5 * 1024 * 1024, "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"),
-    ("payload_08_10MB.pdf", 10 * 1024 * 1024, "application/pdf"),
-    ("payload_09_25MB.png", 25 * 1024 * 1024, "image/png"),
-    ("payload_10_50MB.pdf", 50 * 1024 * 1024, "application/pdf"),
-]
+import mimetypes
+
+DATASET_DIR = Path(__file__).resolve().parents[2] / "dataset_uji_10_payload"
+
+MIME_MAP = {
+    ".txt": "text/plain",
+    ".pdf": "application/pdf",
+    ".docx": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    ".xlsx": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    ".png": "image/png",
+    ".jpg": "image/jpeg",
+    ".jpeg": "image/jpeg",
+}
 
 
-def build_payload(filename: str, size_bytes: int) -> bytes:
-    """Membuat payload uji berukuran tepat size_bytes dengan magic bytes valid."""
-    ext = Path(filename).suffix.lower()
-    if ext == ".txt":
-        unit = b"AMANAH-VAULT-EVAL-2026-LOSSLESS-TEST-"
-        reps = (size_bytes // len(unit)) + 1
-        return (unit * reps)[:size_bytes]
-
-    headers = {
-        ".pdf": b"%PDF-1.4\n%AMANAH-EVAL\n",
-        ".docx": b"PK\x03\x04AMANAH-DOCX-EVAL",
-        ".xlsx": b"PK\x03\x04AMANAH-XLSX-EVAL",
-        ".png": b"\x89PNG\r\n\x1a\nAMANAH-PNG",
-        ".jpg": b"\xff\xd8\xff\xe0\x00\x10JFIF",
-    }
-    header = headers[ext]
-    if size_bytes <= len(header):
-        return header[:size_bytes]
-    return header + os.urandom(size_bytes - len(header))
+def load_dataset_files() -> list[tuple[str, bytes, str]]:
+    """Memuat seluruh berkas uji nyata dari folder dataset_uji_10_payload."""
+    if not DATASET_DIR.is_dir():
+        raise FileNotFoundError(f"Folder dataset tidak ditemukan: {DATASET_DIR}")
+    files = sorted(p for p in DATASET_DIR.iterdir() if p.is_file())
+    if len(files) < 10:
+        raise RuntimeError(f"Minimal 10 berkas diperlukan di {DATASET_DIR}, ditemukan {len(files)}.")
+    loaded = []
+    for p in files:
+        mime = MIME_MAP.get(p.suffix.lower()) or mimetypes.guess_type(p.name)[0] or "application/octet-stream"
+        loaded.append((p.name, p.read_bytes(), mime))
+    return loaded
 
 
 def format_size(size_bytes: int) -> str:
@@ -173,9 +167,10 @@ def generate_svg_chart(rows: list[dict], svg_path: Path) -> None:
 def run_evaluation():
     client = TestClient(app)
     rows = []
+    dataset_files = load_dataset_files()
 
-    for idx, (filename, size_bytes, mime) in enumerate(PAYLOAD_SPECS, start=1):
-        plaintext = build_payload(filename, size_bytes)
+    for idx, (filename, plaintext, mime) in enumerate(dataset_files, start=1):
+        size_bytes = len(plaintext)
         original_sha256 = compute_sha256(plaintext)
 
         # 1. Pure Crypto Engine timing + peak memory

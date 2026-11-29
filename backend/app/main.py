@@ -167,6 +167,7 @@ def demo_restore_ciphertext(doc_id: str):
 
 @app.post("/api/v1/encrypt", response_model=EncryptResponse)
 async def encrypt_document(file: UploadFile = File(...)):
+    start_t = time.perf_counter()
     safe_filename, ext = sanitize_filename(file.filename or "")
     plaintext = await _read_upload_with_limit(file, MAX_FILE_SIZE_BYTES)
     if len(plaintext) == 0:
@@ -238,6 +239,7 @@ async def encrypt_document(file: UploadFile = File(...)):
         sha256_original=result["sha256_original"],
         threshold_k=3,
         total_n=5,
+        encrypt_time_ms=round((time.perf_counter() - start_t) * 1000, 2),
         shares=share_items,
     )
 

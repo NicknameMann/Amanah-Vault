@@ -1,0 +1,8 @@
+{
+  "doc_id": "b826356e-f789-4797-b404-3199f73c4292",
+  "scheme": "Shamir-3-of-5",
+  "share_index": 5,
+  "share_value_hex": "b7dbfc6f5f0b90c9f5649b9a6d52618d6ab8c1ab32a44c6df5d6cf73f439bcee",
+  "checksum_sha256": "9808a2b9b5cca56fe4322ae0cddc4d38a57c15a46d766a2d1aa52dfe7a2193c6",
+  "holder_label": "Brankas"
+}

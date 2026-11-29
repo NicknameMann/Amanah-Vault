@@ -1,0 +1,8 @@
+{
+  "doc_id": "b826356e-f789-4797-b404-3199f73c4292",
+  "scheme": "Shamir-3-of-5",
+  "share_index": 1,
+  "share_value_hex": "78bd289c70dfd033278723349838e63318e46e02f229f025edc10cbaf73605c5",
+  "checksum_sha256": "bc6d40b18cfa93ed4db9c955432a2ca656f9192b887ff6ffbeceef2c2606435c",
+  "holder_label": "Ketua"
+}

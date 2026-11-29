@@ -25,6 +25,7 @@ class EncryptResponse(BaseModel):
     sha256_original: str
     threshold_k: int
     total_n: int
+    encrypt_time_ms: float = 0.0
     shares: List[ShareItem]
 
 

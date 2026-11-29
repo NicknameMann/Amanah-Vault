@@ -1,0 +1,8 @@
+{
+  "doc_id": "b826356e-f789-4797-b404-3199f73c4292",
+  "scheme": "Shamir-3-of-5",
+  "share_index": 4,
+  "share_value_hex": "bf5ec9aa9e03b04137dc4322464861d7a19edbe9f54b45d7289faee583d46d03",
+  "checksum_sha256": "da00f932d9548e0027fdfae3ca477fc2023457dfdd0c581c08306d4b4156b6ff",
+  "holder_label": "Cadangan Luring"
+}

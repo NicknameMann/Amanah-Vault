@@ -1,0 +1,13 @@
+=== Payload 01 — Teks 1 KB ===
+Proyek: AMANAH Vault (AES-256-GCM + Shamir 3-of-5)
+
+Data uji integritas dokumen digital Universitas Negeri Malang — verifikasi SHA-256 lossless.
+Data uji integritas dokumen digital Universitas Negeri Malang — verifikasi SHA-256 lossless.
+Data uji integritas dokumen digital Universitas Negeri Malang — verifikasi SHA-256 lossless.
+Data uji integritas dokumen digital Universitas Negeri Malang — verifikasi SHA-256 lossless.
+Data uji integritas dokumen digital Universitas Negeri Malang — verifikasi SHA-256 lossless.
+Data uji integritas dokumen digital Universitas Negeri Malang — verifikasi SHA-256 lossless.
+Data uji integritas dokumen digital Universitas Negeri Malang — verifikasi SHA-256 lossless.
+Data uji integritas dokumen digital Universitas Negeri Malang — verifikasi SHA-256 lossless.
+Data uji integritas dokumen digital Universitas Negeri Malang — verifikasi SHA-256 lossless.
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA

@@ -1,11 +1,11 @@
 no,filename,size_label,original_size_bytes,ciphertext_size_bytes,ciphertext_overhead_bytes,crypto_metadata_bytes,sha256_match,aes_encrypt_ms,aes_decrypt_ms,api_encrypt_ms,api_recover_ms,shamir_split_ms,shamir_combine_ms,peak_memory_mb,valid_key_combos_16,invalid_key_combos_rejected_15,under_quorum_2_share_rejected,tamper_1bit_invalidtag_rejected
-1,payload_01_1KB.txt,1 KB,1024,1024,0,28,True,6.031,1.115,156.097,41.328,0.395,0.111,0.01,16,15,True,True
-2,payload_02_10KB.txt,10 KB,10240,10240,0,28,True,1.331,0.519,23.441,9.365,0.242,0.081,0.03,16,15,True,True
-3,payload_03_50KB.docx,50 KB,51200,51200,0,28,True,1.145,0.489,17.485,9.591,0.203,0.054,0.15,16,15,True,True
-4,payload_04_100KB.png,100 KB,102400,102400,0,28,True,1.624,0.44,18.558,10.368,0.238,0.055,0.29,16,15,True,True
-5,payload_05_500KB.jpg,500 KB,512000,512000,0,28,True,3.885,1.023,22.481,12.128,0.197,0.054,1.47,16,15,True,True
-6,payload_06_1MB.pdf,1 MB,1048576,1048576,0,28,True,6.683,1.96,29.698,16.546,0.211,0.059,3.0,16,15,True,True
-7,payload_07_5MB.xlsx,5 MB,5242880,5242880,0,28,True,33.836,7.228,100.07,53.158,0.243,0.059,15.0,16,15,True,True
-8,payload_08_10MB.pdf,10 MB,10485760,10485760,0,28,True,85.524,8.093,165.605,74.265,0.227,0.06,30.0,16,15,True,True
-9,payload_09_25MB.png,25 MB,26214400,26214400,0,28,True,166.258,18.741,361.684,158.066,0.22,0.088,75.0,16,15,True,True
-10,payload_10_50MB.pdf,50 MB,52428800,52428800,0,28,True,322.823,96.183,1232.954,398.647,0.215,0.059,150.0,16,15,True,True
+1,01_payload_1KB.txt,1 KB,1024,1024,0,28,True,1.311,0.214,39.881,6.67,0.111,0.028,0.01,16,15,True,True
+2,02_payload_10KB.txt,10 KB,10240,10240,0,28,True,0.476,0.203,12.086,4.272,0.099,0.026,0.03,16,15,True,True
+3,03_payload_50KB.docx,49 KB,51132,51132,0,28,True,0.578,0.206,12.353,4.73,0.098,0.026,0.15,16,15,True,True
+4,04_payload_100KB.pdf,99 KB,102371,102371,0,28,True,0.767,0.243,12.553,4.673,0.096,0.026,0.29,16,15,True,True
+5,05_payload_500KB.xlsx,499 KB,511932,511932,0,28,True,1.945,0.615,15.195,6.215,0.099,0.027,1.47,16,15,True,True
+6,06_payload_1MB.jpg,1 MB,1048576,1048576,0,28,True,3.663,1.199,17.383,8.135,0.116,0.039,3.0,16,15,True,True
+7,07_payload_2MB.png,2 MB,2097152,2097152,0,28,True,8.301,1.635,24.931,11.096,0.111,0.028,6.0,16,15,True,True
+8,08_payload_10MB.pdf,9 MB,10485735,10485735,0,28,True,53.45,11.918,177.079,56.395,0.128,0.035,30.0,16,15,True,True
+9,09_payload_25MB.docx,24 MB,26214332,26214332,0,28,True,110.083,32.76,445.402,89.839,0.156,0.042,75.0,16,15,True,True
+10,10_payload_49MB.pdf,48 MB,51380199,51380199,0,28,True,210.35,67.507,2152.115,254.752,0.145,0.04,147.0,16,15,True,True

@@ -2,6 +2,17 @@
 
 Proyek kriptografi terapan berbasis **AES-256-GCM** dan **Shamir Secret Sharing (Threshold 3-of-5)** menggunakan arsitektur **React + Python FastAPI + SQLite**. PostgreSQL juga dapat dipilih menggunakan `DATABASE_URL`.
 
+## Cara Cepat (1 Perintah)
+- **Linux / Mac:**
+  ```bash
+  ./run.sh
+  ```
+- **Windows:**
+  ```bat
+  run.bat
+  ```
+Skrip otomatis menyiapkan `venv` + dependensi jika belum ada, lalu menjalankan Backend (`http://127.0.0.1:8000`) dan Frontend (`http://localhost:5173`) sekaligus.
+
 ## Menjalankan Backend (Python + FastAPI)
 ```bash
 cd backend

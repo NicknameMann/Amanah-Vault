@@ -1,0 +1,8 @@
+{
+  "doc_id": "b826356e-f789-4797-b404-3199f73c4292",
+  "scheme": "Shamir-3-of-5",
+  "share_index": 3,
+  "share_value_hex": "3eb2422ee810b0e3ea682c4b58fa55def97f0044341f2f73de5fd4c7cece6d33",
+  "checksum_sha256": "6365b50203a5bbc1f470e07bc59688423f3f7208dac95fc03efe3c81ccd7321d",
+  "holder_label": "Anggota 2"
+}
